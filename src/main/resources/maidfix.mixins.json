@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "maidfix.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "plugin": "maidfix.mixin.MaidFixMixinPlugin",
+  "mixins": [
+    "SpellTaskWanderMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

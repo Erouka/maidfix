@@ -1,0 +1,8 @@
+{
+  "maidfix.configuration.enableFriendlyFireFix": "主人不会误伤女仆",
+  "maidfix.configuration.enableFriendlyFireFix.tooltip": "开启后，你（以及同队且关闭友伤的玩家）对女仆造成的伤害完全无效：不掉血、不播受击音、不打断动作。怪物、火焰、摔落等伤害不受影响。",
+  "maidfix.configuration.enableSpellTaskWander": "法术任务空闲时游走",
+  "maidfix.configuration.enableSpellTaskWander.tooltip": "开启后，「法术战斗 / 远程法术」任务在没有目标时会像原版「空闲」「攻击」任务一样，在活动范围内溜达。关闭则保持万法皆通原本的站桩。",
+  "maidfix.configuration.wanderOnlyWhenNoTarget": "只在没有目标时游走",
+  "maidfix.configuration.wanderOnlyWhenNoTarget.tooltip": "推荐开启：只有完全没有攻击目标时才游走；有目标时保持原位，避免施法间隙乱走。关闭则只要任务启用就允许游走。"
+}

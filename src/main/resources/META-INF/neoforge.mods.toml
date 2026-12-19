@@ -1,0 +1,42 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+
+[[mods]]
+    modId = "maidfix"
+    version = "1.0.0"
+    displayName = "车万女仆：酒狐修复"
+    authors = "MaidFix"
+    description = '''车万女仆的附属模组：修复主人误伤女仆、以及「法术战斗 / 远程法术」任务没有目标时站着不动的问题。
+两个功能都可以在模组配置里单独开关。'''
+
+[[mixins]]
+    config = "maidfix.mixins.json"
+
+[[dependencies.maidfix]]
+    modId = "neoforge"
+    type = "required"
+    versionRange = "[21.1.0,)"
+    ordering = "NONE"
+    side = "BOTH"
+
+[[dependencies.maidfix]]
+    modId = "minecraft"
+    type = "required"
+    versionRange = "[1.21.1,1.21.2)"
+    ordering = "NONE"
+    side = "BOTH"
+
+[[dependencies.maidfix]]
+    modId = "touhou_little_maid"
+    type = "required"
+    versionRange = "[1.5.0,)"
+    ordering = "NONE"
+    side = "BOTH"
+
+[[dependencies.maidfix]]
+    modId = "touhou_little_maid_spell"
+    type = "optional"
+    versionRange = "[0,)"
+    ordering = "NONE"
+    side = "BOTH"

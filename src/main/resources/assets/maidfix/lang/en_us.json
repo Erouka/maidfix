@@ -1,0 +1,8 @@
+{
+  "maidfix.configuration.enableFriendlyFireFix": "No friendly fire from the owner",
+  "maidfix.configuration.enableFriendlyFireFix.tooltip": "When enabled, damage from the maid's owner (and allied players) is completely ignored: no health loss, no hurt sound, no interruption. Mobs, fire and fall damage still apply.",
+  "maidfix.configuration.enableSpellTaskWander": "Wander while spell tasks are idle",
+  "maidfix.configuration.enableSpellTaskWander.tooltip": "When enabled, maids on the spell-combat tasks wander around within their work area when they have no target, just like the vanilla idle/attack tasks. Disable to keep the original stand-still behaviour.",
+  "maidfix.configuration.wanderOnlyWhenNoTarget": "Only wander without a target",
+  "maidfix.configuration.wanderOnlyWhenNoTarget.tooltip": "Recommended: wander only when there is no attack target at all, and stay in place while fighting (avoids drifting between casts). Disable to allow wandering whenever the task is active."
+}
