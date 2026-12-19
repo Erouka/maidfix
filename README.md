@@ -15,7 +15,7 @@
 ## 安装
 
 1. 需要 Minecraft **1.21.1** + **NeoForge 21.1.x** + **车万女仆（Touhou Little Maid）1.5.4**。
-2. 把 [dist/maidfix-1.0.0.jar](dist/maidfix-1.0.0.jar)（或 [Releases](../../releases) 里的附件）放进 `mods/` 目录。
+2. 把 [dist/maidfix-1.0.0.jar](dist/maidfix-1.0.0.jar)（或 [Releases](https://github.com/Erouka/maidfix/releases) 里的附件）放进 `mods/` 目录。
 3. 「万法皆通（Touhou Little Maid: Spell）」是可选依赖：装了才有法术任务游走修复，没装也能正常加载。
 
 **不要**同时使用之前那种直接修改 TLM / 万法皆通 jar 的补丁——硬补丁会把行为写死，让这里的开关失效。
